@@ -1,0 +1,38 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Editor and OS files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Datasets, generated models, and logs
+/data/raw/*
+/data/processed/*
+/models/*
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.aiff
+*.joblib
+*.pkl
+*.pickle
+*.log
+!/data/raw/.gitkeep
+!/data/processed/.gitkeep
+!/models/.gitkeep
