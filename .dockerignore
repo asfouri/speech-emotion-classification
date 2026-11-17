@@ -1,0 +1,10 @@
+# Never bake the CREMA-D audio data or trained artifacts into the image.
+data/
+models/
+.git/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.zip

@@ -1,0 +1,14 @@
+services:
+  ml:
+    build: .
+    image: crema-d-ml:dev
+    working_dir: /app
+    environment:
+      DATA_DIR: /app/data
+      MODEL_DIR: /app/models
+    volumes:
+      - ./data:/app/data:ro
+      - ./models:/app/models
+      - ./src:/app/src
+    # Keep the development container running so the team can exec commands.
+    command: ["sleep", "infinity"]

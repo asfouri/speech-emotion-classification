@@ -1,0 +1,23 @@
+# Keep datasets and generated models local.
+/data/*
+!/data/.gitkeep
+/models/*
+!/models/.gitkeep
+
+# Python environments and caches.
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local credentials and editor files.
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
