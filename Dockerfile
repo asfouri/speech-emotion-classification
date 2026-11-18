@@ -18,6 +18,8 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Keep app code in the image; Compose also bind-mounts src/ for live edits.
 COPY src/ ./src/
+COPY configs/ ./configs/
+COPY main.py test.py ./
 
 # Compose overrides this with a long-running command for development.
 CMD ["python", "-c", "print('CREMA-D environment ready')"]

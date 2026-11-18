@@ -10,5 +10,9 @@ services:
       - ./data:/app/data:ro
       - ./models:/app/models
       - ./src:/app/src
+      - ./configs:/app/configs:ro
+      - ./results:/app/results
+      - ./main.py:/app/main.py:ro
+      - ./test.py:/app/test.py:ro
     # Keep the development container running so the team can exec commands.
     command: ["sleep", "infinity"]

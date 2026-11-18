@@ -1,11 +1,18 @@
 # Keep datasets and generated models local.
 /data/*
 !/data/.gitkeep
+!/data/audio/
+/data/audio/*
+!/data/audio/.gitkeep
+!/data/labels.csv
 /models/*
 !/models/.gitkeep
+/results/*
+!/results/.gitkeep
 
 # Python environments and caches.
 .venv/
+.validation/
 venv/
 __pycache__/
 *.py[cod]
