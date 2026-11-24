@@ -3,7 +3,7 @@
 from pathlib import Path
 
 import pandas as pd
-
+import librosa
 
 def load_dataset(audio_dir, labels_csv, group_column=None):
     """Return paths, emotion labels, and optional speaker/group identifiers."""
@@ -38,3 +38,25 @@ def load_dataset(audio_dir, labels_csv, group_column=None):
         paths.append(path)
     groups = table[group_column].to_numpy() if group_column else None
     return paths, table["emotion"].to_numpy(), groups
+
+
+#Decode audio files into waveforms
+def decode_audio(audio_path):
+    """
+    Decode an audio file into a waveform.
+
+    Parameters:
+        audio_path: Path to the audio file.
+
+    Returns:
+        waveform: NumPy array of audio samples.
+        sample_rate: Original sampling rate in Hz.
+    """
+
+    waveform, sample_rate = librosa.load(
+        audio_path,
+        sr=None,
+        mono=False
+    )
+
+    return waveform, sample_rate
