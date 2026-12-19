@@ -12,5 +12,8 @@ services:
       - ./src:/app/src
       - ./results:/app/results
       - ./inspect_waveform.py:/app/inspect_waveform.py:ro
+      - ./apply_highpass.py:/app/apply_highpass.py:ro
+      - ./compare_denoising.py:/app/compare_denoising.py:ro
+      - ./apply_trimming.py:/app/apply_trimming.py:ro
     # Keep the development container running so the team can exec commands.
     command: ["sleep", "infinity"]

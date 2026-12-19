@@ -5,6 +5,7 @@
 /data/audio/*
 !/data/audio/.gitkeep
 !/data/labels.csv
+!/data/splits.csv
 /models/*
 !/models/.gitkeep
 /results/*

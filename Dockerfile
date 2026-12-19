@@ -18,7 +18,7 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 # Keep app code in the image; Compose also bind-mounts src/ for live edits.
 COPY src/ ./src/
-COPY inspect_waveform.py ./
+COPY inspect_waveform.py apply_highpass.py compare_denoising.py apply_trimming.py ./
 
 # Compose overrides this with a long-running command for development.
 CMD ["python", "-c", "print('CREMA-D environment ready')"]

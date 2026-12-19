@@ -29,6 +29,32 @@ and original sample rate.
 docker compose exec ml python -c "from src.data import decode_audio; waveform, rate = decode_audio('data/audio/1001_DFA_ANG_XX.wav'); print(waveform.shape, rate)"
 ```
 
+## Apply the high-pass filter
+
+The filtered WAV and comparison plot are written to `results/highpass/`, which
+is mounted back to the host.
+
+```powershell
+docker compose exec ml python apply_highpass.py data/audio/1087_IWW_FEA_XX.wav
+```
+
+## Compare noise reduction methods
+
+The three versions and a spectrogram comparison are written to
+`results/denoising/<recording>/`.
+
+```powershell
+docker compose exec ml python compare_denoising.py data/audio/1006_IEO_SAD_HI.wav
+```
+
+## Trim silence
+
+The trimmed WAV and a plot are written to `results/trimming/`.
+
+```powershell
+docker compose exec ml python apply_trimming.py data/audio/1057_IEO_FEA_HI.wav
+```
+
 ## Stop
 
 ```powershell
