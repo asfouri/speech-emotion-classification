@@ -5,11 +5,12 @@ scores the best model (SVC, C=1) on the same 5 speaker folds (training actors on
 
   no_denoise      no noise reduction, silence trimmed
   highpass_only   high-pass 80 Hz only, silence trimmed
+  loudness_norm   high-pass 80 Hz, then every recording set to the same loudness, silence trimmed
   current         high-pass + Wiener, silence trimmed   (data/processed/features.csv)
   no_trim         high-pass + Wiener, silence kept
 
 Each variant's features are saved in data/processed/features_<variant>.csv and
-reused on the next run. The first run takes about 25 minutes on 8 cores.
+reused on the next run, so only a new variant is built (about 8 minutes on 8 cores).
 
   python compare_preprocessing.py
 """
@@ -41,10 +42,22 @@ def no_denoise(waveform, sample_rate):
     return waveform
 
 
+TARGET_RMS = 0.05  # -26 dBFS: loud enough for speech, leaves headroom so few peaks clip
+
+
+def highpass_loudness_norm(waveform, sample_rate):
+    """High-pass, then scale the recording to the same average loudness as all the others."""
+    filtered = highpass_filter(waveform, sample_rate)
+    start, end = silence_bounds(filtered, sample_rate)  # measure loudness on speech only, not on silence
+    rms = np.sqrt(np.mean(filtered[..., start:end] ** 2))
+    return filtered * (TARGET_RMS / rms) if rms > 0 else filtered
+
+
 # variant -> (noise reduction, trim silence); None = the features run.py already built
 VARIANTS = {
     "no_denoise": (no_denoise, True),
     "highpass_only": (highpass_filter, True),
+    "loudness_norm": (highpass_loudness_norm, True),
     "current": None,
     "no_trim": (reduce_noise, False),
 }
