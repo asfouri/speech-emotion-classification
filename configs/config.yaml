@@ -1,0 +1,30 @@
+# Settings of the final model. Relative paths start at the project root.
+paths:
+  audio: data/audio
+  splits: data/splits.csv
+  feature_cache: data/processed/final_566
+  model: models/emotion_ridge_320.joblib
+  results: Presentation_Data/results/ridge_320
+
+# Sizes of the fixed speaker split, checked every time it is loaded.
+dataset:
+  train_recordings: 5889
+  train_actors: 72
+  test_recordings: 1552
+  test_actors: 19
+  folds: 5
+
+model:
+  compare_features: 128   # ComParE descriptors kept by the first ANOVA (of 6,373)
+  selected_features: 320  # columns kept by the second ANOVA (of 566)
+  prosody_weight: 1.5     # applied to energy, pitch and timing after scaling
+  ridge_alpha: 100.0
+
+extraction:
+  workers: 4
+
+# Clips from held-out actors that test.py classifies when no file is given.
+demo_recordings:
+  - 1013_IEO_HAP_MD.wav
+  - 1001_DFA_ANG_XX.wav
+  - 1040_IEO_SAD_HI.wav

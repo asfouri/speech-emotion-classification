@@ -17,14 +17,14 @@ os.environ["NUMBA_CACHE_DIR"] = str(UI / ".cache" / "numba")
 os.environ["MPLCONFIGDIR"] = str(UI / ".cache" / "matplotlib")
 os.environ["MPLBACKEND"] = "Agg"
 
-from ridge_320 import MODEL, audio
-import joblib
+from src.config import load_config
+from src.predict import load_model, predict_recording
 import numpy as np
 import soundfile as sf
 
 MAX_BYTES = 20 * 1024 * 1024
 MAX_SECONDS = 30
-SAMPLES = ("1013_IEO_HAP_MD.wav", "1001_DFA_ANG_XX.wav", "1040_IEO_SAD_HI.wav")
+CONFIG = load_config()
 STATIC = {
     "/": ("index.html", "text/html; charset=utf-8"),
     "/style.css": ("style.css", "text/css; charset=utf-8"),
@@ -34,7 +34,7 @@ STATIC = {
 
 
 class InvalidClip(ValueError):
-    pass
+    """The uploaded recording cannot be analyzed. The message is shown to the user."""
 
 
 def inspect_clip(data):
@@ -56,26 +56,27 @@ def inspect_clip(data):
 
 
 class Predictor:
+    """Keep the trained model in memory and classify uploaded recordings."""
+
     def __init__(self):
-        self.bundle = joblib.load(MODEL)
+        self.bundle = load_model(CONFIG.model)
         self.lock = threading.Lock()
-        audio.smile.init()
 
     def predict(self, data):
+        """Return the emotion and decision scores for the bytes of an audio file."""
         inspect_clip(data)
         # openSMILE uses shared native extractors. Serialize access across browser tabs.
         with self.lock:
             try:
-                frame = audio.recording_row(BytesIO(data), self.bundle)
+                emotion, scores = predict_recording(BytesIO(data), self.bundle)
             except (ValueError, RuntimeError, OSError) as exc:
                 raise InvalidClip("Could not extract speech features. Try a longer, clearer recording.") from exc
-            model = self.bundle["model"]
-            label = model.predict(frame)[0]
-            scores = model.decision_function(frame)[0]
-            return {"emotion": str(label), "scores": dict(zip(model.classes_.tolist(), scores.tolist()))}
+            return {"emotion": emotion, "scores": scores}
 
 
 class Handler(BaseHTTPRequestHandler):
+    """Serve the page and the prediction API to this computer only."""
+
     def setup(self):
         super().setup()
         self.connection.settimeout(30)
@@ -142,20 +143,21 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
+    """Load the model and start the local server."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--port", type=int, default=8765)
     parser.add_argument("--open", action="store_true", help="Open the interface in your browser")
     args = parser.parse_args()
-    if not MODEL.is_file():
-        parser.error("The trained model is missing. Expected models/emotion_ridge_320.joblib.")
+    if not CONFIG.model.is_file():
+        parser.error(f"The trained model is missing. Expected {CONFIG.model}.")
     try:
         server = ThreadingHTTPServer(("127.0.0.1", args.port), Handler)
     except OSError as exc:
         parser.error(f"Could not start on port {args.port}. Try --port 8766. {exc}")
     with server:
         server.predictor = Predictor()
-        server.samples = {f"/samples/{i}": audio.DATA / "audio" / name
-                          for i, name in enumerate(SAMPLES, 1) if (audio.DATA / "audio" / name).is_file()}
+        server.samples = {f"/samples/{i}": CONFIG.audio / name
+                          for i, name in enumerate(CONFIG.demo_recordings, 1) if (CONFIG.audio / name).is_file()}
         url = f"http://127.0.0.1:{server.server_port}/"
         print(f"Voxora is ready at {url}  (Ctrl+C to stop)", flush=True)
         if args.open:

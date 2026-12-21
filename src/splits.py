@@ -4,6 +4,8 @@ import numpy as np
 import pandas as pd
 from sklearn.model_selection import GroupShuffleSplit, StratifiedGroupKFold
 
+EMOTIONS = ("angry", "disgust", "fear", "happy", "neutral", "sad")
+
 
 def actor_of(filename):
     """CREMA-D actor ID: the first 4 digits of the filename, e.g. 1001."""
@@ -85,3 +87,29 @@ def load_splits(path="data/splits.csv"):
     table = pd.read_csv(path, dtype={"actor": str})
     check_speaker_splits(table, n_folds=table["fold"].max() + 1)
     return table
+
+
+def load_partitions(path, expected):
+    """
+    Load the fixed split and separate the training and test recordings.
+
+    Parameters:
+        path: The split file.
+        expected: dict with the recording, actor and fold counts (see config.yaml).
+
+    Returns:
+        (train, test) DataFrames indexed by file name, with no actor in common.
+    """
+
+    split = load_splits(path).set_index("filename", verify_integrity=True)
+    if not split["actor"].eq(split.index.str[:4]).all() or set(split["emotion"]) != set(EMOTIONS):
+        raise ValueError("Invalid actor or emotion in the split")
+    train, test = split[split["split"] == "train"], split[split["split"] == "test"]
+    found = {
+        "train_recordings": len(train), "train_actors": train["actor"].nunique(),
+        "test_recordings": len(test), "test_actors": test["actor"].nunique(),
+        "folds": train["fold"].nunique(),
+    }
+    if found != expected or len(train) + len(test) != len(split):
+        raise ValueError(f"The split has {found}, expected {expected}")
+    return train, test
