@@ -1,0 +1,8 @@
+# Preserve the exact bytes used by the feature cache and archive checksums.
+* -text
+*.wav binary
+*.npy binary
+*.npz binary
+*.joblib binary
+*.zip binary
+*.png binary

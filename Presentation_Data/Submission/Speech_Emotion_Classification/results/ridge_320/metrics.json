@@ -1,0 +1,17 @@
+{
+  "model": "RidgeClassifier",
+  "alpha": 100.0,
+  "features": 320,
+  "input_features": 566,
+  "augmentation": false,
+  "train_recordings": 5889,
+  "train_actors": 72,
+  "train_accuracy": 0.6624214637459671,
+  "test_recordings": 1552,
+  "test_actors": 19,
+  "correct": 914,
+  "train_test_gap_pp": 7.350393797277121,
+  "accuracy": 0.5889175257731959,
+  "balanced_accuracy": 0.5893719003684925,
+  "macro_f1": 0.5870581140099213
+}

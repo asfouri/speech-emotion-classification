@@ -1,0 +1,12 @@
+{
+  "test_actors": 19,
+  "test_recordings": 1552,
+  "train_actors": 72,
+  "train_recordings": 5889,
+  "features": 566,
+  "augmentation": false,
+  "correct": 911,
+  "accuracy": 0.5869845360824743,
+  "balanced_accuracy": 0.5879062422076303,
+  "macro_f1": 0.5870687776463431
+}

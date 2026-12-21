@@ -1,0 +1,449 @@
+﻿screen_rank,rank_in_group,segments,smile,model,features,accuracy_pct,balanced_accuracy_pct,macro_f1_pct,parameters,fold,n_fit,n_val
+1,1,5,ComParE,RidgeClassifierCV,550,60.50788,60.90844,60.78268,default,0,4747,1142
+2,1,3,ComParE,LinearSVC,478,60.33275,60.66585,60.57701,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+3,1,5,both,LinearSVC,638,60.33275,60.62286,60.48987,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+4,1,0,both,LinearSVC,458,60.33275,60.60853,60.60405,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+5,2,5,ComParE,LinearSVC,550,60.33275,60.60853,60.51736,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+6,1,2,ComParE,LogisticRegression,442,60.15762,60.36593,60.50424,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+7,3,5,ComParE,CalibratedClassifierCV,550,59.98249,60.33830,60.24963,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+8,2,5,both,LogisticRegression,638,59.98249,60.26665,60.25823,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+9,1,2,both,LogisticRegression,530,59.89492,60.16685,60.27779,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+10,1,3,both,LinearSVC,566,59.80736,60.15303,60.04009,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+11,4,5,ComParE,RidgeClassifier,550,59.71979,60.09622,59.88240,default,0,4747,1142
+12,2,2,both,LinearSVC,530,59.63222,59.95343,59.98346,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+13,3,5,both,SVC,638,59.63222,59.95343,59.64561,default,0,4747,1142
+14,2,2,ComParE,LinearSVC,442,59.63222,59.91044,60.00636,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+15,1,5,eGeMAPS,RidgeClassifierCV,510,59.54466,59.93961,59.72390,default,0,4747,1142
+16,5,5,ComParE,SVC,550,59.54466,59.89662,59.45825,default,0,4747,1142
+17,3,2,ComParE,SVC,442,59.54466,59.85363,59.42877,default,0,4747,1142
+18,3,2,both,CalibratedClassifierCV,530,59.54466,59.83930,59.93833,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+19,6,5,ComParE,LogisticRegression,550,59.54466,59.73898,59.82954,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+20,4,5,both,RidgeClassifierCV,638,59.45709,59.88280,59.62195,default,0,4747,1142
+21,4,2,ComParE,CalibratedClassifierCV,442,59.45709,59.81115,59.85773,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+22,5,5,both,CalibratedClassifierCV,638,59.45709,59.78249,59.77083,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+23,2,3,ComParE,SVC,478,59.36953,59.68269,59.16080,default,0,4747,1142
+24,1,5,none,SVC,422,59.36953,59.65403,59.41014,default,0,4747,1142
+25,3,3,ComParE,LogisticRegression,478,59.36953,59.63969,59.72193,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+26,1,3,none,LinearSVC,350,59.19440,59.54041,59.28584,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+27,2,5,none,RidgeClassifierCV,422,59.19440,59.49742,59.30279,default,0,4747,1142
+28,2,0,both,CalibratedClassifierCV,458,59.19440,59.42576,59.40604,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+29,2,3,both,SVC,566,59.10683,59.42628,59.16873,default,0,4747,1142
+30,4,2,both,SVC,530,59.10683,59.39762,59.03456,default,0,4747,1142
+31,3,3,both,XGBClassifier,566,59.10683,59.38328,58.85372,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+32,1,0,ComParE,LinearSVC,370,59.10683,59.36895,59.26704,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+33,3,5,none,LinearSVC,422,59.10683,59.36895,59.09211,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+34,5,2,ComParE,RidgeClassifierCV,442,59.10683,59.35462,59.35629,default,0,4747,1142
+35,2,5,eGeMAPS,RidgeClassifier,510,59.01926,59.36947,59.20653,default,0,4747,1142
+36,1,3,eGeMAPS,LinearSVC,438,59.01926,59.36947,59.11696,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+37,3,5,eGeMAPS,SVC,510,59.01926,59.32648,59.09722,default,0,4747,1142
+38,4,3,ComParE,LGBMClassifier,478,59.01926,59.32648,58.58216,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+39,4,5,eGeMAPS,LinearSVC,510,58.93170,59.25534,59.06324,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+40,7,5,ComParE,XGBClassifier,550,58.93170,59.21234,58.58940,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+41,5,3,ComParE,RidgeClassifierCV,478,58.84413,59.21286,59.11947,default,0,4747,1142
+42,6,3,ComParE,CalibratedClassifierCV,478,58.84413,59.19853,59.20260,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+43,4,3,both,CalibratedClassifierCV,566,58.84413,59.18420,59.14517,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+44,1,2,none,CalibratedClassifierCV,314,58.84413,59.15554,59.08582,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+45,2,3,none,SVC,350,58.84413,59.14120,58.72907,default,0,4747,1142
+46,2,2,none,SVC,314,58.84413,59.11254,58.70583,default,0,4747,1142
+47,4,5,none,LogisticRegression,422,58.84413,59.06955,59.12564,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+48,6,5,both,LinearDiscriminantAnalysis,638,58.75657,59.17038,58.88485,default,0,4747,1142
+49,5,5,eGeMAPS,LinearDiscriminantAnalysis,510,58.75657,59.12739,58.97615,default,0,4747,1142
+50,1,2,eGeMAPS,LinearSVC,402,58.75657,59.04140,59.00522,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+51,3,0,both,SVC,458,58.75657,59.02707,58.69507,default,0,4747,1142
+52,6,5,eGeMAPS,LogisticRegression,510,58.75657,59.01274,59.01998,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+53,5,3,both,RidgeClassifierCV,566,58.66900,59.04192,58.87373,default,0,4747,1142
+54,3,3,none,LogisticRegression,350,58.66900,58.94160,58.92343,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+55,1,0,eGeMAPS,LinearSVC,330,58.66900,58.92727,58.77334,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+56,6,2,ComParE,LGBMClassifier,442,58.66900,58.92727,58.16001,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+57,2,0,ComParE,LogisticRegression,370,58.66900,58.86995,58.90252,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+58,2,3,eGeMAPS,LinearDiscriminantAnalysis,438,58.58144,58.89912,58.80110,default,0,4747,1142
+59,7,3,ComParE,XGBClassifier,478,58.58144,58.75582,58.25201,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+60,8,5,ComParE,LinearDiscriminantAnalysis,550,58.49387,58.89964,58.66486,default,0,4747,1142
+61,7,5,both,RidgeClassifier,638,58.49387,58.89964,58.59773,default,0,4747,1142
+62,3,3,eGeMAPS,LogisticRegression,438,58.49387,58.79932,58.78248,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+63,5,5,none,RidgeClassifier,422,58.49387,58.79932,58.62246,default,0,4747,1142
+64,4,3,eGeMAPS,SVC,438,58.49387,58.79932,58.58871,default,0,4747,1142
+65,8,5,both,LGBMClassifier,638,58.49387,58.75633,58.08076,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+66,4,0,both,LogisticRegression,458,58.49387,58.65602,58.81640,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+67,6,3,both,RidgeClassifier,566,58.40630,58.79984,58.60043,default,0,4747,1142
+68,7,2,ComParE,LinearDiscriminantAnalysis,442,58.40630,58.78551,58.57368,default,0,4747,1142
+69,6,5,none,NuSVC,422,58.40630,58.68519,58.36845,default,0,4747,1142
+70,2,0,eGeMAPS,RidgeClassifierCV,330,58.40630,58.67086,58.60434,default,0,4747,1142
+71,3,0,ComParE,SVC,370,58.40630,58.67086,58.17540,default,0,4747,1142
+72,7,5,eGeMAPS,CalibratedClassifierCV,510,58.31874,58.62838,58.49719,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+73,7,3,both,LogisticRegression,566,58.31874,58.61405,58.61894,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+74,4,0,ComParE,CalibratedClassifierCV,370,58.31874,58.59972,58.58856,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+75,7,5,none,LinearDiscriminantAnalysis,422,58.23117,58.61457,58.40165,default,0,4747,1142
+76,4,3,none,CalibratedClassifierCV,350,58.23117,58.52858,58.39165,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+77,5,0,ComParE,RidgeClassifierCV,370,58.23117,58.51425,58.42315,default,0,4747,1142
+78,3,2,none,LinearSVC,314,58.23117,58.51425,58.32388,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+79,2,2,eGeMAPS,SVC,402,58.23117,58.51425,58.31618,default,0,4747,1142
+80,5,0,both,XGBClassifier,458,58.14361,58.44311,57.68092,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+81,4,2,none,LogisticRegression,314,58.14361,58.31414,58.44405,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+82,5,3,none,XGBClassifier,350,58.14361,58.31414,57.82163,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+83,8,3,ComParE,RidgeClassifier,478,58.05604,58.44363,58.27476,default,0,4747,1142
+84,6,0,both,LinearDiscriminantAnalysis,458,58.05604,58.44363,58.26928,default,0,4747,1142
+85,3,2,eGeMAPS,LGBMClassifier,402,58.05604,58.38630,57.74498,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+86,7,0,both,RidgeClassifierCV,458,58.05604,58.37197,58.26033,default,0,4747,1142
+87,6,0,ComParE,XGBClassifier,370,58.05604,58.35764,57.72492,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+88,8,5,none,CalibratedClassifierCV,422,58.05604,58.32898,58.26478,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+89,5,2,both,LGBMClassifier,530,58.05604,58.32898,57.65511,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+90,3,0,eGeMAPS,SVC,330,58.05604,58.31465,58.12167,default,0,4747,1142
+91,8,2,ComParE,RidgeClassifier,442,58.05604,58.30032,58.24473,default,0,4747,1142
+92,8,0,both,RidgeClassifier,458,57.96848,58.30083,58.18853,default,0,4747,1142
+93,7,0,ComParE,RidgeClassifier,370,57.96848,58.27217,58.21567,default,0,4747,1142
+94,4,0,eGeMAPS,RidgeClassifier,330,57.96848,58.18619,58.18948,default,0,4747,1142
+95,6,2,both,RidgeClassifier,530,57.88091,58.20103,58.16883,default,0,4747,1142
+96,5,0,eGeMAPS,LinearDiscriminantAnalysis,330,57.79335,58.12989,58.06918,default,0,4747,1142
+97,5,3,eGeMAPS,RidgeClassifierCV,438,57.79335,58.11556,57.95876,default,0,4747,1142
+98,4,2,eGeMAPS,CalibratedClassifierCV,402,57.79335,58.07257,58.08950,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+99,6,3,eGeMAPS,RidgeClassifier,438,57.79335,58.05824,57.98110,default,0,4747,1142
+100,1,0,none,SVC,242,57.79335,58.02958,57.61003,default,0,4747,1142
+101,5,2,none,LinearDiscriminantAnalysis,314,57.70578,58.10175,57.89205,default,0,4747,1142
+102,7,2,both,RidgeClassifierCV,530,57.70578,58.03009,58.02221,default,0,4747,1142
+103,6,2,none,RidgeClassifierCV,314,57.70578,57.97277,57.86575,default,0,4747,1142
+104,8,3,both,LinearDiscriminantAnalysis,566,57.61821,58.05927,57.75587,default,0,4747,1142
+105,9,5,both,XGBClassifier,638,57.61821,57.95895,57.23805,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+106,8,5,eGeMAPS,LGBMClassifier,510,57.61821,57.93029,57.19610,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+107,9,3,both,LGBMClassifier,566,57.61821,57.93029,57.16624,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+108,8,2,both,XGBClassifier,530,57.53065,57.88781,57.31800,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+109,9,5,eGeMAPS,NuSVC,510,57.53065,57.84482,57.45298,default,0,4747,1142
+110,5,2,eGeMAPS,LogisticRegression,402,57.53065,57.70152,57.83071,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+111,2,0,none,LinearDiscriminantAnalysis,242,57.44308,57.81667,57.67915,default,0,4747,1142
+112,7,3,eGeMAPS,CalibratedClassifierCV,438,57.44308,57.80234,57.65941,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+113,6,3,none,LinearDiscriminantAnalysis,350,57.44308,57.78801,57.74549,default,0,4747,1142
+114,9,2,ComParE,XGBClassifier,442,57.44308,57.75935,57.17587,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+115,8,3,eGeMAPS,XGBClassifier,438,57.44308,57.71636,57.14918,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+116,9,5,none,LGBMClassifier,422,57.44308,57.71636,57.14332,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+117,7,2,none,RidgeClassifier,314,57.44308,57.68770,57.57670,default,0,4747,1142
+118,6,2,eGeMAPS,RidgeClassifierCV,402,57.44308,57.67337,57.75556,default,0,4747,1142
+119,8,0,ComParE,LinearDiscriminantAnalysis,370,57.35552,57.80286,57.59374,default,0,4747,1142
+120,7,3,none,NuSVC,350,57.35552,57.68821,57.08315,default,0,4747,1142
+121,8,3,none,RidgeClassifierCV,350,57.35552,57.67388,57.49895,default,0,4747,1142
+122,9,5,ComParE,LGBMClassifier,550,57.35552,57.63089,56.98923,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+123,3,0,none,RidgeClassifier,242,57.35552,57.54491,57.49590,default,0,4747,1142
+124,10,5,both,NuSVC,638,57.26795,57.60274,56.91140,default,0,4747,1142
+125,9,2,both,LinearDiscriminantAnalysis,530,57.26795,57.58841,57.56354,default,0,4747,1142
+126,9,0,ComParE,LGBMClassifier,370,57.26795,57.53109,56.68050,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+127,6,0,eGeMAPS,CalibratedClassifierCV,330,57.26795,57.51676,57.49242,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+128,7,2,eGeMAPS,RidgeClassifier,402,57.26795,57.50243,57.49553,default,0,4747,1142
+129,9,3,none,LGBMClassifier,350,57.26795,57.44511,56.86175,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+130,10,5,ComParE,NuSVC,550,57.18039,57.56026,56.85270,default,0,4747,1142
+131,8,2,eGeMAPS,LinearDiscriminantAnalysis,402,57.18039,57.47428,57.47292,default,0,4747,1142
+132,9,3,eGeMAPS,NuSVC,438,57.18039,57.47428,57.08282,default,0,4747,1142
+133,4,0,none,RidgeClassifierCV,242,57.18039,57.35964,57.26426,default,0,4747,1142
+134,10,2,ComParE,NuSVC,442,57.09282,57.44613,56.64900,default,0,4747,1142
+135,8,2,none,NuSVC,314,57.09282,57.38881,56.84876,default,0,4747,1142
+136,7,0,eGeMAPS,LogisticRegression,330,57.09282,57.27417,57.36403,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+137,9,2,none,LGBMClassifier,314,57.09282,57.21685,56.92577,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+138,10,3,eGeMAPS,LGBMClassifier,438,57.00525,57.23169,56.63991,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+139,9,3,ComParE,LinearDiscriminantAnalysis,478,56.83012,57.29004,57.07104,default,0,4747,1142
+140,10,3,ComParE,NuSVC,478,56.83012,57.24704,56.21518,default,0,4747,1142
+141,8,0,eGeMAPS,LGBMClassifier,330,56.56743,56.84733,56.21442,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+142,10,2,none,XGBClassifier,314,56.56743,56.76135,56.36154,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+143,10,3,both,NuSVC,566,56.47986,56.84784,56.10570,default,0,4747,1142
+144,10,3,none,RidgeClassifier,350,56.39229,56.70505,56.56375,default,0,4747,1142
+145,5,0,none,LinearSVC,242,56.39229,56.59041,56.49819,"{'C': 0.01, 'dual': False, 'max_iter': 3000}",0,4747,1142
+146,9,0,eGeMAPS,NuSVC,330,56.30473,56.59092,56.16390,default,0,4747,1142
+147,10,5,none,XGBClassifier,422,56.30473,56.57659,56.04118,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+148,6,0,none,CalibratedClassifierCV,242,56.30473,56.53360,56.53790,"{'estimator': LinearSVC(C=0.01, dual=False, random_state=42), 'cv': 3, 'n_jobs': 1}",0,4747,1142
+149,7,0,none,LGBMClassifier,242,56.21716,56.47679,55.66475,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+150,10,2,both,NuSVC,530,56.12960,56.46297,55.72660,default,0,4747,1142
+151,10,0,ComParE,NuSVC,370,56.12960,56.44864,55.58605,default,0,4747,1142
+152,9,0,both,LGBMClassifier,458,56.12960,56.41998,55.65465,"{'n_estimators': 35, 'num_leaves': 12, 'colsample_bytree': 0.35, 'n_jobs': 1, 'verbosity': -1}",0,4747,1142
+153,9,2,eGeMAPS,NuSVC,402,56.12960,56.40565,55.96495,default,0,4747,1142
+154,10,2,eGeMAPS,XGBClassifier,402,56.04203,56.30585,55.87085,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+155,10,0,eGeMAPS,XGBClassifier,330,56.04203,56.27719,55.80252,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+156,8,0,none,XGBClassifier,242,55.95447,56.10574,55.53744,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+157,10,0,both,NuSVC,458,55.77933,56.09243,55.27419,default,0,4747,1142
+158,11,3,eGeMAPS,SGDClassifier,438,55.77933,56.02078,56.23941,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+159,9,0,none,LogisticRegression,242,55.77933,55.97779,55.97992,"{'C': 0.03, 'max_iter': 1000}",0,4747,1142
+160,10,0,none,NuSVC,242,55.60420,55.86417,55.22947,default,0,4747,1142
+161,11,0,both,Perceptron,458,55.60420,55.41993,55.29036,default,0,4747,1142
+162,10,5,eGeMAPS,XGBClassifier,510,55.34151,55.55044,55.03608,"{'n_estimators': 35, 'max_depth': 3, 'colsample_bytree': 0.35, 'n_jobs': 1, 'tree_method': 'hist'}",0,4747,1142
+163,11,3,both,Perceptron,566,54.90368,55.23773,54.92346,default,0,4747,1142
+164,11,3,none,SGDClassifier,350,54.55342,54.85286,54.82646,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+165,11,0,eGeMAPS,SGDClassifier,330,54.55342,54.72389,54.69715,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+166,11,2,ComParE,Perceptron,442,54.37828,54.58161,54.77959,default,0,4747,1142
+167,12,2,ComParE,SGDClassifier,442,54.37828,54.38098,54.97959,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+168,11,3,ComParE,PassiveAggressiveClassifier,478,54.29072,54.33850,54.29488,default,0,4747,1142
+169,11,2,both,Perceptron,530,54.20315,54.63995,54.37346,default,0,4747,1142
+170,11,5,none,SGDClassifier,422,54.02802,54.19673,54.11502,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+171,11,5,ComParE,SGDClassifier,550,54.02802,54.01044,54.29483,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+172,11,2,eGeMAPS,PassiveAggressiveClassifier,402,53.85289,54.02579,54.15011,default,0,4747,1142
+173,11,5,both,Perceptron,638,53.85289,53.96847,53.90335,default,0,4747,1142
+174,12,3,eGeMAPS,PassiveAggressiveClassifier,438,53.59019,53.94135,53.71741,default,0,4747,1142
+175,11,5,eGeMAPS,SGDClassifier,510,53.59019,53.78371,54.20029,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+176,12,5,ComParE,Perceptron,550,53.50263,53.54061,53.75349,default,0,4747,1142
+177,12,5,none,Perceptron,422,53.41506,53.78474,53.16171,default,0,4747,1142
+178,12,2,eGeMAPS,Perceptron,402,53.41506,53.74175,53.52628,default,0,4747,1142
+179,13,2,eGeMAPS,RandomForestClassifier,402,53.41506,53.74175,52.91364,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+180,14,2,eGeMAPS,SGDClassifier,402,53.41506,53.55545,53.57174,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+181,12,3,ComParE,Perceptron,478,53.41506,53.28318,53.26215,default,0,4747,1142
+182,11,2,none,PassiveAggressiveClassifier,314,53.23993,53.59947,53.66006,default,0,4747,1142
+183,12,0,both,SGDClassifier,458,53.23993,53.35585,53.68596,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+184,12,3,both,SGDClassifier,566,53.23993,53.29853,53.75091,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+185,12,5,both,PassiveAggressiveClassifier,638,52.88967,52.98531,53.26362,default,0,4747,1142
+186,12,2,none,SGDClassifier,314,52.71454,52.91468,53.10138,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+187,13,3,ComParE,SGDClassifier,478,52.71454,52.91468,53.25466,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+188,15,2,eGeMAPS,ExtraTreesClassifier,402,52.53940,52.90138,51.81003,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+189,12,2,both,SGDClassifier,530,52.53940,52.61477,53.18271,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+190,13,3,eGeMAPS,RandomForestClassifier,438,52.45184,52.77292,51.81677,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+191,12,5,eGeMAPS,RandomForestClassifier,510,52.36427,52.70178,51.76362,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+192,13,5,eGeMAPS,PassiveAggressiveClassifier,510,52.36427,52.63012,52.60001,default,0,4747,1142
+193,14,3,ComParE,RandomForestClassifier,478,52.27671,52.60198,51.22576,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+194,13,5,both,SGDClassifier,638,52.27671,52.30104,52.58486,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+195,12,0,eGeMAPS,Perceptron,330,52.18914,52.30155,52.20324,default,0,4747,1142
+196,11,0,ComParE,SGDClassifier,370,52.18914,52.18691,52.43679,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+197,11,0,none,Perceptron,242,52.10158,52.53135,51.53168,default,0,4747,1142
+198,13,2,ComParE,PassiveAggressiveClassifier,442,51.92644,52.04514,52.54845,default,0,4747,1142
+199,13,3,both,PassiveAggressiveClassifier,566,51.92644,51.90184,51.87783,default,0,4747,1142
+200,13,2,none,RandomForestClassifier,314,51.83888,52.05998,51.33424,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+201,14,5,eGeMAPS,Perceptron,510,51.83888,52.00266,52.07076,default,0,4747,1142
+202,15,3,ComParE,ExtraTreesClassifier,478,51.66375,52.03235,50.27132,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+203,13,5,none,RandomForestClassifier,422,51.66375,51.76007,50.97441,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+204,14,5,both,RandomForestClassifier,638,51.57618,51.81790,50.65802,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+205,13,0,eGeMAPS,RandomForestClassifier,330,51.57618,51.78924,50.72849,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+206,14,2,ComParE,RandomForestClassifier,442,51.57618,51.73192,50.93066,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+207,12,3,none,ExtraTreesClassifier,350,51.57618,51.73192,50.62552,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+208,13,0,both,ExtraTreesClassifier,458,51.48862,51.80408,50.27040,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+209,14,3,eGeMAPS,ExtraTreesClassifier,438,51.48862,51.77542,50.21959,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+210,14,3,both,RandomForestClassifier,566,51.48862,51.70377,50.81109,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+211,12,0,none,ExtraTreesClassifier,242,51.48862,51.60346,50.53272,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+212,13,2,both,RandomForestClassifier,530,51.40105,51.66129,50.59180,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+213,13,5,ComParE,PassiveAggressiveClassifier,550,51.40105,51.60397,51.65286,default,0,4747,1142
+214,12,0,ComParE,PassiveAggressiveClassifier,370,51.31349,51.70480,51.42216,default,0,4747,1142
+215,14,0,both,RandomForestClassifier,458,51.31349,51.53283,50.59617,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+216,13,3,none,RandomForestClassifier,350,51.31349,51.46118,50.44849,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+217,14,2,both,PassiveAggressiveClassifier,530,51.31349,51.13158,51.05154,default,0,4747,1142
+218,15,2,both,ExtraTreesClassifier,530,51.22592,51.66232,49.89970,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+219,14,5,ComParE,RandomForestClassifier,550,51.22592,51.47602,50.32686,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+220,14,0,eGeMAPS,ExtraTreesClassifier,330,51.13835,51.34756,50.10810,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+221,15,5,eGeMAPS,ExtraTreesClassifier,510,51.05079,51.41972,49.95038,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+222,15,0,both,PassiveAggressiveClassifier,458,51.05079,51.19044,51.56249,default,0,4747,1142
+223,13,0,none,PassiveAggressiveClassifier,242,50.78809,51.17764,51.06323,default,0,4747,1142
+224,14,3,none,PassiveAggressiveClassifier,350,50.70053,51.14950,51.16201,default,0,4747,1142
+225,15,5,both,ExtraTreesClassifier,638,50.70053,50.92021,49.63611,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+226,15,2,ComParE,ExtraTreesClassifier,442,50.52539,50.80659,49.41322,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+227,13,0,ComParE,RandomForestClassifier,370,50.52539,50.70628,49.59401,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+228,14,0,none,RandomForestClassifier,242,50.43783,50.72112,49.48574,"{'n_estimators': 40, 'n_jobs': 1}",0,4747,1142
+229,14,2,none,ExtraTreesClassifier,314,50.43783,50.60648,49.25342,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+230,15,0,none,SGDClassifier,242,50.35026,50.36338,50.18316,"{'max_iter': 300, 'tol': 0.001}",0,4747,1142
+231,15,2,none,Perceptron,314,50.17513,50.36440,50.55274,default,0,4747,1142
+232,14,0,ComParE,ExtraTreesClassifier,370,50.08757,50.29326,48.65616,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+233,15,3,eGeMAPS,Perceptron,438,49.91243,49.74973,50.00878,default,0,4747,1142
+234,15,5,ComParE,ExtraTreesClassifier,550,49.82487,50.16582,48.46277,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+235,15,3,both,ExtraTreesClassifier,566,49.56217,49.86642,48.51155,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+236,14,5,none,ExtraTreesClassifier,422,49.29947,49.55269,48.13451,"{'n_estimators': 50, 'n_jobs': 1}",0,4747,1142
+237,15,0,ComParE,Perceptron,370,49.12434,48.93751,48.43977,default,0,4747,1142
+238,15,3,none,Perceptron,350,49.03678,49.43958,48.75347,default,0,4747,1142
+239,15,0,eGeMAPS,PassiveAggressiveClassifier,330,48.86165,49.12534,48.97468,default,0,4747,1142
+240,16,5,both,KNeighborsClassifier,638,48.33625,48.62685,47.17265,default,0,4747,1142
+241,15,5,none,PassiveAggressiveClassifier,422,47.98599,48.14167,47.97435,default,0,4747,1142
+242,16,5,ComParE,KNeighborsClassifier,550,47.63573,47.90010,46.52538,default,0,4747,1142
+243,16,5,eGeMAPS,KNeighborsClassifier,510,47.54816,47.85762,46.46758,default,0,4747,1142
+244,16,2,eGeMAPS,KNeighborsClassifier,402,46.93520,47.17335,46.15267,default,0,4747,1142
+245,16,3,both,KNeighborsClassifier,566,46.67250,46.85961,45.62549,default,0,4747,1142
+246,16,5,none,KNeighborsClassifier,422,46.58494,46.80280,45.35951,default,0,4747,1142
+247,16,2,none,KNeighborsClassifier,314,46.40981,46.56021,45.23811,default,0,4747,1142
+248,16,3,eGeMAPS,KNeighborsClassifier,438,46.14711,46.49010,45.09877,default,0,4747,1142
+249,16,2,both,KNeighborsClassifier,530,46.14711,46.33246,44.99476,default,0,4747,1142
+250,16,3,ComParE,KNeighborsClassifier,478,45.97198,46.20451,44.70870,default,0,4747,1142
+251,16,2,ComParE,KNeighborsClassifier,442,45.79685,45.93326,44.48629,default,0,4747,1142
+252,16,0,both,KNeighborsClassifier,458,45.53415,45.73417,44.45768,default,0,4747,1142
+253,16,0,eGeMAPS,KNeighborsClassifier,330,45.53415,45.64819,44.73745,default,0,4747,1142
+254,16,3,none,KNeighborsClassifier,350,45.09632,45.36414,43.74534,default,0,4747,1142
+255,16,0,ComParE,KNeighborsClassifier,370,44.65849,44.75050,43.59105,default,0,4747,1142
+256,16,0,none,KNeighborsClassifier,242,44.65849,44.69318,43.51857,default,0,4747,1142
+257,17,2,none,QuadraticDiscriminantAnalysis,314,44.30823,43.90706,42.95984,default,0,4747,1142
+258,17,3,both,AdaBoostClassifier,566,44.22067,44.79605,40.95988,{'n_estimators': 12},0,4747,1142
+259,18,2,none,CategoricalNB,314,44.22067,44.58109,40.84799,10 quantile bins fitted to training data,0,4747,1142
+260,17,0,none,QuadraticDiscriminantAnalysis,242,44.22067,44.12252,42.70279,default,0,4747,1142
+261,18,0,none,CategoricalNB,242,44.04553,44.45314,40.37859,10 quantile bins fitted to training data,0,4747,1142
+262,17,3,none,CategoricalNB,350,44.04553,44.35283,40.74828,10 quantile bins fitted to training data,0,4747,1142
+263,17,0,both,BaggingClassifier,458,44.04553,43.90859,43.88975,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+264,17,5,ComParE,BaggingClassifier,550,43.95797,43.98076,43.80330,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+265,17,5,none,CategoricalNB,422,43.87040,44.19622,40.32819,10 quantile bins fitted to training data,0,4747,1142
+266,17,2,eGeMAPS,NearestCentroid,402,43.87040,44.13890,41.86550,default,0,4747,1142
+267,17,2,both,BaggingClassifier,530,43.87040,43.76631,43.69436,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+268,17,0,ComParE,AdaBoostClassifier,370,43.78284,44.32571,39.92412,{'n_estimators': 12},0,4747,1142
+269,17,3,ComParE,AdaBoostClassifier,478,43.78284,44.18240,40.63673,{'n_estimators': 12},0,4747,1142
+270,19,0,none,NearestCentroid,242,43.69527,43.99662,41.29687,default,0,4747,1142
+271,17,5,both,BaggingClassifier,638,43.69527,43.58104,43.41350,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+272,17,3,eGeMAPS,NearestCentroid,438,43.60771,43.92548,41.52535,default,0,4747,1142
+273,19,2,none,NearestCentroid,314,43.60771,43.86816,41.59182,default,0,4747,1142
+274,18,3,ComParE,BaggingClassifier,478,43.60771,43.52423,43.53305,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+275,17,5,eGeMAPS,NearestCentroid,510,43.52014,43.76836,41.39505,default,0,4747,1142
+276,17,0,eGeMAPS,CategoricalNB,330,43.34501,43.72639,39.56633,10 quantile bins fitted to training data,0,4747,1142
+277,18,0,eGeMAPS,NearestCentroid,330,43.34501,43.59742,41.21497,default,0,4747,1142
+278,18,3,none,NearestCentroid,350,43.25744,43.52628,41.05905,default,0,4747,1142
+279,18,2,both,AdaBoostClassifier,530,43.16988,43.51246,40.94930,{'n_estimators': 12},0,4747,1142
+280,18,3,both,NearestCentroid,566,43.16988,43.49813,41.00381,default,0,4747,1142
+281,17,2,ComParE,AdaBoostClassifier,442,43.16988,43.29751,40.67233,{'n_estimators': 12},0,4747,1142
+282,18,5,none,GaussianNB,422,43.08231,43.36967,39.36423,default,0,4747,1142
+283,18,0,both,AdaBoostClassifier,458,43.08231,43.32668,40.85083,{'n_estimators': 12},0,4747,1142
+284,18,5,ComParE,NearestCentroid,550,42.99475,43.37018,40.65462,default,0,4747,1142
+285,18,5,eGeMAPS,BaggingClassifier,510,42.90718,42.91212,42.89499,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+286,18,2,eGeMAPS,CategoricalNB,402,42.81961,43.17058,39.05413,10 quantile bins fitted to training data,0,4747,1142
+287,19,3,none,GaussianNB,350,42.81961,43.08460,39.00649,default,0,4747,1142
+288,19,5,none,NearestCentroid,422,42.81961,43.07027,40.44126,default,0,4747,1142
+289,19,0,eGeMAPS,BaggingClassifier,330,42.81961,42.68335,42.63978,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+290,18,0,ComParE,QuadraticDiscriminantAnalysis,370,42.81961,42.48273,39.98551,default,0,4747,1142
+291,19,2,both,NearestCentroid,530,42.73205,43.11377,40.74348,default,0,4747,1142
+292,19,3,ComParE,NearestCentroid,478,42.73205,43.07078,40.48108,default,0,4747,1142
+293,18,3,eGeMAPS,CategoricalNB,438,42.73205,43.02779,38.95605,10 quantile bins fitted to training data,0,4747,1142
+294,19,2,eGeMAPS,BaggingClassifier,402,42.73205,42.59788,42.58932,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+295,18,2,ComParE,BaggingClassifier,442,42.64448,42.62705,42.50597,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+296,19,2,ComParE,NearestCentroid,442,42.55692,42.95716,40.32863,default,0,4747,1142
+297,18,5,both,NearestCentroid,638,42.55692,42.88551,40.19677,default,0,4747,1142
+298,20,2,none,GaussianNB,314,42.55692,42.85685,38.63351,default,0,4747,1142
+299,19,5,eGeMAPS,CategoricalNB,510,42.55692,42.85685,38.62223,10 quantile bins fitted to training data,0,4747,1142
+300,20,0,none,GaussianNB,242,42.46935,42.80004,38.62593,default,0,4747,1142
+301,19,3,both,BaggingClassifier,566,42.46935,42.49910,42.41867,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+302,20,3,none,BaggingClassifier,350,42.46935,42.38446,42.22047,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+303,19,0,ComParE,NearestCentroid,370,42.38179,42.82921,39.90113,default,0,4747,1142
+304,19,0,both,NearestCentroid,458,42.29422,42.70075,39.98606,default,0,4747,1142
+305,20,5,none,BaggingClassifier,422,42.20665,42.31435,41.92972,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+306,20,5,eGeMAPS,BernoulliNB,510,42.11909,42.30053,38.76194,default,0,4747,1142
+307,19,3,eGeMAPS,BernoulliNB,438,42.11909,42.27187,38.71089,default,0,4747,1142
+308,21,2,none,AdaBoostClassifier,314,42.03152,42.30104,39.55457,{'n_estimators': 12},0,4747,1142
+309,20,2,eGeMAPS,QuadraticDiscriminantAnalysis,402,42.03152,41.49854,40.36652,default,0,4747,1142
+310,20,3,eGeMAPS,BaggingClassifier,438,41.85639,41.81483,41.89141,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+311,21,3,eGeMAPS,GaussianNB,438,41.76883,42.18793,37.74444,default,0,4747,1142
+312,21,2,eGeMAPS,AdaBoostClassifier,402,41.76883,42.07329,40.43952,{'n_estimators': 12},0,4747,1142
+313,21,3,none,BernoulliNB,350,41.76883,41.92999,38.72948,default,0,4747,1142
+314,21,5,eGeMAPS,GaussianNB,510,41.68126,42.05947,37.82730,default,0,4747,1142
+315,22,3,none,QuadraticDiscriminantAnalysis,350,41.68126,41.11367,39.63928,default,0,4747,1142
+316,20,0,eGeMAPS,GaussianNB,330,41.59370,42.03132,37.37836,default,0,4747,1142
+317,22,2,eGeMAPS,GaussianNB,402,41.59370,42.00266,37.58332,default,0,4747,1142
+318,19,5,both,AdaBoostClassifier,638,41.50613,41.90286,38.06737,{'n_estimators': 12},0,4747,1142
+319,23,2,eGeMAPS,BernoulliNB,402,41.50613,41.67358,38.17648,default,0,4747,1142
+320,21,0,eGeMAPS,QuadraticDiscriminantAnalysis,330,41.50613,41.30099,39.56932,default,0,4747,1142
+321,21,0,none,BaggingClassifier,242,41.33100,41.14438,41.13134,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+322,20,2,ComParE,QuadraticDiscriminantAnalysis,442,41.33100,40.64282,37.91932,default,0,4747,1142
+323,19,5,ComParE,AdaBoostClassifier,550,41.24343,41.67511,38.75627,{'n_estimators': 12},0,4747,1142
+324,21,5,none,BernoulliNB,422,41.24343,41.38851,38.17478,default,0,4747,1142
+325,20,3,both,CategoricalNB,566,41.15587,41.73294,34.47644,10 quantile bins fitted to training data,0,4747,1142
+326,22,5,none,QuadraticDiscriminantAnalysis,422,41.15587,40.41456,38.50845,default,0,4747,1142
+327,20,0,both,QuadraticDiscriminantAnalysis,458,41.06830,40.41507,37.57691,default,0,4747,1142
+328,20,0,ComParE,BaggingClassifier,370,40.98074,40.96013,41.00294,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+329,21,2,ComParE,CategoricalNB,442,40.89317,41.54819,33.92998,10 quantile bins fitted to training data,0,4747,1142
+330,20,3,ComParE,CategoricalNB,478,40.89317,41.50519,34.07621,10 quantile bins fitted to training data,0,4747,1142
+331,20,2,both,CategoricalNB,530,40.89317,41.49086,34.04295,10 quantile bins fitted to training data,0,4747,1142
+332,20,5,ComParE,CategoricalNB,550,40.89317,41.47653,34.39514,10 quantile bins fitted to training data,0,4747,1142
+333,22,2,none,BaggingClassifier,314,40.89317,40.76002,40.66899,"{'n_estimators': 6, 'max_features': 0.3}",0,4747,1142
+334,21,0,both,CategoricalNB,458,40.80560,41.41972,33.83357,10 quantile bins fitted to training data,0,4747,1142
+335,20,5,both,CategoricalNB,638,40.80560,41.39106,34.20061,10 quantile bins fitted to training data,0,4747,1142
+336,23,2,none,BernoulliNB,314,40.80560,40.96115,37.75536,default,0,4747,1142
+337,22,2,ComParE,DecisionTreeClassifier,442,40.80560,40.84651,40.84478,default,0,4747,1142
+338,21,2,both,DecisionTreeClassifier,530,40.71804,40.67506,40.88778,default,0,4747,1142
+339,21,0,ComParE,CategoricalNB,370,40.63047,41.27745,33.49418,10 quantile bins fitted to training data,0,4747,1142
+340,22,5,eGeMAPS,AdaBoostClassifier,510,40.63047,40.86187,37.89560,{'n_estimators': 12},0,4747,1142
+341,22,0,eGeMAPS,BernoulliNB,330,40.63047,40.77588,36.94196,default,0,4747,1142
+342,23,0,eGeMAPS,AdaBoostClassifier,330,40.28021,39.98976,38.13985,{'n_estimators': 12},0,4747,1142
+343,23,5,none,AdaBoostClassifier,422,40.10508,40.19141,37.29434,{'n_estimators': 12},0,4747,1142
+344,21,3,both,BernoulliNB,566,40.01751,40.33523,34.71730,default,0,4747,1142
+345,21,5,both,BernoulliNB,638,39.92995,40.23543,34.66854,default,0,4747,1142
+346,21,3,ComParE,BernoulliNB,478,39.92995,40.22110,34.38168,default,0,4747,1142
+347,21,5,ComParE,BernoulliNB,550,39.66725,39.97902,34.25989,default,0,4747,1142
+348,22,2,both,BernoulliNB,530,39.57968,39.86489,34.07569,default,0,4747,1142
+349,23,2,ComParE,BernoulliNB,442,39.49212,39.76509,33.79051,default,0,4747,1142
+350,22,0,both,BernoulliNB,458,39.40455,39.69395,33.74194,default,0,4747,1142
+351,22,0,ComParE,DecisionTreeClassifier,370,39.31699,39.27888,39.53139,default,0,4747,1142
+352,22,0,none,BernoulliNB,242,39.22942,39.29372,35.82286,default,0,4747,1142
+353,23,5,eGeMAPS,QuadraticDiscriminantAnalysis,510,39.22942,38.30493,35.12126,default,0,4747,1142
+354,22,3,ComParE,GaussianNB,478,39.14186,39.55218,34.41612,default,0,4747,1142
+355,22,5,ComParE,GaussianNB,550,39.14186,39.53785,34.29306,default,0,4747,1142
+356,23,0,ComParE,BernoulliNB,370,39.05429,39.32340,32.91533,default,0,4747,1142
+357,23,3,none,AdaBoostClassifier,350,39.05429,39.25175,35.73096,{'n_estimators': 12},0,4747,1142
+358,22,3,both,DecisionTreeClassifier,566,39.05429,39.07979,39.38844,default,0,4747,1142
+359,23,3,ComParE,QuadraticDiscriminantAnalysis,478,38.96673,38.13450,34.13587,default,0,4747,1142
+360,23,2,both,QuadraticDiscriminantAnalysis,530,38.87916,38.00604,34.49961,default,0,4747,1142
+361,22,3,eGeMAPS,AdaBoostClassifier,438,38.79159,39.05266,36.74203,{'n_estimators': 12},0,4747,1142
+362,22,5,both,GaussianNB,638,38.70403,39.12483,33.96971,default,0,4747,1142
+363,23,5,both,DecisionTreeClassifier,638,38.70403,38.59461,38.79238,default,0,4747,1142
+364,23,0,none,DecisionTreeClassifier,242,38.61646,38.58079,38.76511,default,0,4747,1142
+365,24,3,ComParE,DecisionTreeClassifier,478,38.61646,38.48047,38.52602,default,0,4747,1142
+366,23,3,eGeMAPS,QuadraticDiscriminantAnalysis,438,38.61646,37.96458,35.76545,default,0,4747,1142
+367,23,0,both,DecisionTreeClassifier,458,38.52890,38.42367,38.62008,default,0,4747,1142
+368,24,2,both,GaussianNB,530,38.44133,38.85409,33.88060,default,0,4747,1142
+369,24,0,both,GaussianNB,458,38.44133,38.83976,33.94285,default,0,4747,1142
+370,24,3,eGeMAPS,DecisionTreeClassifier,438,38.35377,38.32438,38.36462,default,0,4747,1142
+371,24,2,ComParE,GaussianNB,442,38.26620,38.68315,33.53811,default,0,4747,1142
+372,23,3,both,GaussianNB,566,38.09107,38.49788,33.42529,default,0,4747,1142
+373,23,5,ComParE,QuadraticDiscriminantAnalysis,550,38.00350,37.10835,32.66012,default,0,4747,1142
+374,24,3,both,QuadraticDiscriminantAnalysis,566,38.00350,37.09402,33.02525,default,0,4747,1142
+375,24,0,ComParE,GaussianNB,370,37.91594,38.31261,33.32917,default,0,4747,1142
+376,24,0,eGeMAPS,DecisionTreeClassifier,330,37.65324,37.69794,37.90084,default,0,4747,1142
+377,24,2,eGeMAPS,DecisionTreeClassifier,402,37.47811,37.72762,37.52108,default,0,4747,1142
+378,24,2,none,DecisionTreeClassifier,314,37.30298,37.21275,37.42137,default,0,4747,1142
+379,24,5,eGeMAPS,DecisionTreeClassifier,510,37.30298,37.19842,37.25015,default,0,4747,1142
+380,24,0,none,AdaBoostClassifier,242,37.30298,37.06945,35.62423,{'n_estimators': 12},0,4747,1142
+381,24,5,none,DecisionTreeClassifier,422,36.86515,36.90005,36.71560,default,0,4747,1142
+382,24,5,ComParE,DecisionTreeClassifier,550,36.86515,36.79973,36.74752,default,0,4747,1142
+383,24,5,both,QuadraticDiscriminantAnalysis,638,36.77758,35.89744,32.15365,default,0,4747,1142
+384,24,3,none,DecisionTreeClassifier,350,35.90193,35.85956,35.95352,default,0,4747,1142
+385,25,0,eGeMAPS,ExtraTreeClassifier,330,34.93870,34.83341,34.96520,default,0,4747,1142
+386,25,0,ComParE,ExtraTreeClassifier,370,34.93870,34.81908,34.96817,default,0,4747,1142
+387,25,5,ComParE,ExtraTreeClassifier,550,34.67601,34.61999,34.73103,default,0,4747,1142
+388,25,5,both,ExtraTreeClassifier,638,34.32574,34.29244,34.49767,default,0,4747,1142
+389,25,3,both,ExtraTreeClassifier,566,34.23818,34.12099,34.21369,default,0,4747,1142
+390,25,0,both,ExtraTreeClassifier,458,34.06305,33.89273,33.82897,default,0,4747,1142
+391,25,2,eGeMAPS,ExtraTreeClassifier,402,33.71278,33.59384,33.52162,default,0,4747,1142
+392,25,2,ComParE,ExtraTreeClassifier,442,33.62522,33.58002,33.85208,default,0,4747,1142
+393,25,0,none,ExtraTreeClassifier,242,33.27496,33.19515,33.12729,default,0,4747,1142
+394,25,3,none,ExtraTreeClassifier,350,32.83713,32.68182,32.60910,default,0,4747,1142
+395,25,3,eGeMAPS,ExtraTreeClassifier,438,32.66200,32.63985,32.73410,default,0,4747,1142
+396,25,2,both,ExtraTreeClassifier,530,32.13660,32.14136,32.09243,default,0,4747,1142
+397,25,5,eGeMAPS,ExtraTreeClassifier,510,32.13660,32.09837,32.19485,default,0,4747,1142
+398,25,3,ComParE,ExtraTreeClassifier,478,31.26095,31.17201,31.35885,default,0,4747,1142
+399,25,5,none,ExtraTreeClassifier,422,31.17338,31.10088,31.06100,default,0,4747,1142
+400,25,2,none,ExtraTreeClassifier,314,30.82312,30.77333,30.87991,default,0,4747,1142
+401,26,0,none,DummyClassifier,242,17.07531,16.66667,4.86163,default,0,4747,1142
+402,27,0,none,LabelPropagation,242,17.07531,16.66667,4.86163,default,0,4747,1142
+403,28,0,none,LabelSpreading,242,17.07531,16.66667,4.86163,default,0,4747,1142
+404,26,0,eGeMAPS,DummyClassifier,330,17.07531,16.66667,4.86163,default,0,4747,1142
+405,27,0,eGeMAPS,LabelPropagation,330,17.07531,16.66667,4.86163,default,0,4747,1142
+406,28,0,eGeMAPS,LabelSpreading,330,17.07531,16.66667,4.86163,default,0,4747,1142
+407,26,0,ComParE,DummyClassifier,370,17.07531,16.66667,4.86163,default,0,4747,1142
+408,27,0,ComParE,LabelPropagation,370,17.07531,16.66667,4.86163,default,0,4747,1142
+409,28,0,ComParE,LabelSpreading,370,17.07531,16.66667,4.86163,default,0,4747,1142
+410,26,0,both,DummyClassifier,458,17.07531,16.66667,4.86163,default,0,4747,1142
+411,27,0,both,LabelPropagation,458,17.07531,16.66667,4.86163,default,0,4747,1142
+412,28,0,both,LabelSpreading,458,17.07531,16.66667,4.86163,default,0,4747,1142
+413,26,2,none,DummyClassifier,314,17.07531,16.66667,4.86163,default,0,4747,1142
+414,27,2,none,LabelPropagation,314,17.07531,16.66667,4.86163,default,0,4747,1142
+415,28,2,none,LabelSpreading,314,17.07531,16.66667,4.86163,default,0,4747,1142
+416,26,2,eGeMAPS,DummyClassifier,402,17.07531,16.66667,4.86163,default,0,4747,1142
+417,27,2,eGeMAPS,LabelPropagation,402,17.07531,16.66667,4.86163,default,0,4747,1142
+418,28,2,eGeMAPS,LabelSpreading,402,17.07531,16.66667,4.86163,default,0,4747,1142
+419,26,2,ComParE,DummyClassifier,442,17.07531,16.66667,4.86163,default,0,4747,1142
+420,27,2,ComParE,LabelPropagation,442,17.07531,16.66667,4.86163,default,0,4747,1142
+421,28,2,ComParE,LabelSpreading,442,17.07531,16.66667,4.86163,default,0,4747,1142
+422,26,2,both,DummyClassifier,530,17.07531,16.66667,4.86163,default,0,4747,1142
+423,27,2,both,LabelPropagation,530,17.07531,16.66667,4.86163,default,0,4747,1142
+424,28,2,both,LabelSpreading,530,17.07531,16.66667,4.86163,default,0,4747,1142
+425,26,3,none,DummyClassifier,350,17.07531,16.66667,4.86163,default,0,4747,1142
+426,27,3,none,LabelPropagation,350,17.07531,16.66667,4.86163,default,0,4747,1142
+427,28,3,none,LabelSpreading,350,17.07531,16.66667,4.86163,default,0,4747,1142
+428,26,3,eGeMAPS,DummyClassifier,438,17.07531,16.66667,4.86163,default,0,4747,1142
+429,27,3,eGeMAPS,LabelPropagation,438,17.07531,16.66667,4.86163,default,0,4747,1142
+430,28,3,eGeMAPS,LabelSpreading,438,17.07531,16.66667,4.86163,default,0,4747,1142
+431,26,3,ComParE,DummyClassifier,478,17.07531,16.66667,4.86163,default,0,4747,1142
+432,27,3,ComParE,LabelPropagation,478,17.07531,16.66667,4.86163,default,0,4747,1142
+433,28,3,ComParE,LabelSpreading,478,17.07531,16.66667,4.86163,default,0,4747,1142
+434,26,3,both,DummyClassifier,566,17.07531,16.66667,4.86163,default,0,4747,1142
+435,27,3,both,LabelPropagation,566,17.07531,16.66667,4.86163,default,0,4747,1142
+436,28,3,both,LabelSpreading,566,17.07531,16.66667,4.86163,default,0,4747,1142
+437,26,5,none,DummyClassifier,422,17.07531,16.66667,4.86163,default,0,4747,1142
+438,27,5,none,LabelPropagation,422,17.07531,16.66667,4.86163,default,0,4747,1142
+439,28,5,none,LabelSpreading,422,17.07531,16.66667,4.86163,default,0,4747,1142
+440,26,5,eGeMAPS,DummyClassifier,510,17.07531,16.66667,4.86163,default,0,4747,1142
+441,27,5,eGeMAPS,LabelPropagation,510,17.07531,16.66667,4.86163,default,0,4747,1142
+442,28,5,eGeMAPS,LabelSpreading,510,17.07531,16.66667,4.86163,default,0,4747,1142
+443,26,5,ComParE,DummyClassifier,550,17.07531,16.66667,4.86163,default,0,4747,1142
+444,27,5,ComParE,LabelPropagation,550,17.07531,16.66667,4.86163,default,0,4747,1142
+445,28,5,ComParE,LabelSpreading,550,17.07531,16.66667,4.86163,default,0,4747,1142
+446,26,5,both,DummyClassifier,638,17.07531,16.66667,4.86163,default,0,4747,1142
+447,27,5,both,LabelPropagation,638,17.07531,16.66667,4.86163,default,0,4747,1142
+448,28,5,both,LabelSpreading,638,17.07531,16.66667,4.86163,default,0,4747,1142

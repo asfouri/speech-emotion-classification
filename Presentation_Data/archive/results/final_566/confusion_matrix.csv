@@ -1,0 +1,7 @@
+true_emotion,angry,disgust,fear,happy,neutral,sad
+angry,195,26,18,18,8,0
+disgust,27,134,17,27,17,43
+fear,19,15,143,24,15,49
+happy,43,20,37,139,17,9
+neutral,5,16,16,23,142,25
+sad,2,41,40,6,18,158

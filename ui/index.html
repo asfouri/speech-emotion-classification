@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Voxora · Speech emotion analyzer</title>
+  <link rel="icon" href="/icon.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M9.3 9a2.75 2.75 0 1 1 4.25 2.32c-1 .65-1.55 1.1-1.55 2.18M12 17v.1"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 16V3m-5.3 5.3L12 3l5.3 5.3M4 14v4.5A2.5 2.5 0 0 0 6.5 21h11a2.5 2.5 0 0 0 2.5-2.5V14"/></symbol>
+  <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v1.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 5.3c0-1.4 1.45-2.2 2.65-1.47l10.1 6.7c1.15.77 1.15 2.17 0 2.94l-10.1 6.7C8.45 20.9 7 20.1 7 18.7Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4.5" d="M8 6v12M16 6v12"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+</svg>
+<header><div class="nav">
+  <div class="brand"><img src="/icon.svg" width="37" height="37" alt="">Voxora</div>
+  <div class="tools">
+    <span id="status" role="status">Connecting</span>
+    <button class="help" id="about" aria-label="How it works"><svg><use href="#help"/></svg>How it works</button>
+  </div>
+</div></header>
+<main>
+  <h1>Speech emotion analyzer</h1>
+  <p class="intro">Upload a voice clip to identify the emotion expressed in speech.</p>
+  <section class="panel" aria-label="Audio analyzer">
+    <div id="upload">
+      <div id="drop">
+        <svg viewBox="0 0 480 156" class="art" aria-hidden="true">
+  <defs>
+    <linearGradient id="audio-gradient"><stop stop-color="#d7d1ff" stop-opacity=".32"/><stop offset=".75" stop-color="#9c87ff"/><stop offset="1" stop-color="#9073ff" stop-opacity=".35"/></linearGradient>
+    <linearGradient id="paper" x1=".27" y1="0" x2=".65" y2="1"><stop stop-color="#fefeff"/><stop offset=".47" stop-color="#f1edff"/><stop offset="1" stop-color="#d8ceff"/></linearGradient>
+    <linearGradient id="edge" x2=".2" y2="1"><stop stop-color="#c7b6ff"/><stop offset="1" stop-color="#9875fb"/></linearGradient>
+    <linearGradient id="fold" x2="1" y2="1"><stop stop-color="#dfd4ff"/><stop offset="1" stop-color="#997afa"/></linearGradient>
+    <linearGradient id="note" x1=".3" x2=".7" y2="1"><stop stop-color="#9c7bff"/><stop offset="1" stop-color="#6036e6"/></linearGradient>
+    <filter id="shadow" x="-.6" y="-.6" width="2.2" height="2.4"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#7352dd" flood-opacity=".24"/></filter>
+    <filter id="emboss" x="-.4" y="-.4" width="1.8" height="1.9"><feDropShadow dx="0" dy="2" stdDeviation="1" flood-color="#604bba" flood-opacity=".25"/></filter>
+    <g id="waveHalf" fill="url(#audio-gradient)"><rect x="11" y="74" width="3.5" height="4" rx="1.75"/><rect x="16.85" y="72.5" width="3.5" height="7" rx="1.75"/><rect x="22.7" y="69.5" width="3.5" height="13" rx="1.75"/><rect x="28.549999999999997" y="71.5" width="3.5" height="9" rx="1.75"/><rect x="34.4" y="73.5" width="3.5" height="5" rx="1.75"/><rect x="40.25" y="70.5" width="3.5" height="11" rx="1.75"/><rect x="46.099999999999994" y="68" width="3.5" height="16" rx="1.75"/><rect x="51.949999999999996" y="62" width="3.5" height="28" rx="1.75"/><rect x="57.8" y="55.5" width="3.5" height="41" rx="1.75"/><rect x="63.65" y="61" width="3.5" height="30" rx="1.75"/><rect x="69.5" y="67" width="3.5" height="18" rx="1.75"/><rect x="75.35" y="71" width="3.5" height="10" rx="1.75"/><rect x="81.19999999999999" y="68.5" width="3.5" height="15" rx="1.75"/><rect x="87.05" y="63.5" width="3.5" height="25" rx="1.75"/><rect x="92.89999999999999" y="53" width="3.5" height="46" rx="1.75"/><rect x="98.75" y="42.5" width="3.5" height="67" rx="1.75"/><rect x="104.6" y="51" width="3.5" height="50" rx="1.75"/><rect x="110.44999999999999" y="60.5" width="3.5" height="31" rx="1.75"/><rect x="116.3" y="67.5" width="3.5" height="17" rx="1.75"/><rect x="122.14999999999999" y="71" width="3.5" height="10" rx="1.75"/><rect x="128" y="67.5" width="3.5" height="17" rx="1.75"/><rect x="133.85" y="58" width="3.5" height="36" rx="1.75"/><rect x="139.7" y="45.5" width="3.5" height="61" rx="1.75"/><rect x="145.54999999999998" y="32.5" width="3.5" height="87" rx="1.75"/><rect x="151.39999999999998" y="43.5" width="3.5" height="65" rx="1.75"/><rect x="157.25" y="55" width="3.5" height="42" rx="1.75"/><rect x="163.1" y="62.5" width="3.5" height="27" rx="1.75"/><rect x="168.95" y="68.5" width="3.5" height="15" rx="1.75"/><rect x="174.79999999999998" y="60" width="3.5" height="32" rx="1.75"/><rect x="180.64999999999998" y="54" width="3.5" height="44" rx="1.75"/><rect x="186.5" y="61" width="3.5" height="30" rx="1.75"/><rect x="192.35" y="65" width="3.5" height="22" rx="1.75"/><rect x="198.2" y="68.5" width="3.5" height="15" rx="1.75"/><rect x="204.04999999999998" y="71" width="3.5" height="10" rx="1.75"/><rect x="209.89999999999998" y="72.5" width="3.5" height="7" rx="1.75"/><rect x="215.75" y="74" width="3.5" height="4" rx="1.75"/></g>
+    <path id="page" d="M214 21H250Q254 21 257 24L279 46Q282 49 282 53V111Q282 125 268 125H214Q200 125 200 111V35Q200 21 214 21Z"/>
+    <path id="star" d="M0 -9 Q1 -1 8 0 Q1 1 0 9 Q-1 1 -8 0 Q-1 -1 0 -9"/>
+  </defs>
+  <use href="#waveHalf"/><use href="#waveHalf" transform="translate(480 0) scale(-1 1)"/>
+  <g transform="rotate(-9 240 75)" filter="url(#shadow)">
+    <use href="#page" fill="url(#edge)" y="5" x="-1.5" stroke="#a58aef" stroke-width="1.5"/>
+    <use href="#page" fill="url(#paper)" stroke="#cdbdff" stroke-width="1.8"/>
+    <path d="M252 22V40Q252 51 263 51H281Q281 48 278 46L256 24Q254 22 252 22" fill="url(#fold)" filter="url(#emboss)"/>
+    <path d="M228 89V63Q228 59 232 58L257 54Q262 53 262 58V91C262 102 242 105 242 95C242 89 250 86 256 87V68L234 71V95C234 106 213 109 213 99C213 92 222 89 228 89Z" fill="url(#note)" filter="url(#emboss)"/>
+  </g>
+  <use href="#star" transform="translate(181 22) scale(.87)" fill="#a98cfa"/>
+  <use href="#star" transform="translate(302 26) scale(.65)" fill="#8664f7"/>
+  <use href="#star" transform="translate(304 122) scale(.95)" fill="#b798ff"/>
+  <circle cx="186" cy="114" r="3" fill="#d7caff"/><circle cx="316" cy="42" r="2.8" fill="#cfbcff"/>
+</svg>
+        <h2 id="dropTitle">Drop your audio file here</h2>
+        <p class="limits">WAV, MP3, M4A or FLAC <b class="split">·</b> <span>Up to 20 MB <b>·</b> 30 sec max</span></p>
+        <button class="primary" id="browse"><svg><use href="#up"/></svg>Browse files</button>
+      </div>
+      <div id="samples" hidden>
+        <div class="divider"><h3>Or try a sample</h3></div>
+        <div id="choices"></div>
+      </div>
+    </div>
+    <input id="file" type="file" hidden accept=".wav,.mp3,.flac,.m4a,audio/wav,audio/mpeg,audio/flac,audio/mp4">
+    <div id="analysis" hidden>
+      <div class="player">
+        <button id="playback" disabled aria-label="Play clip"><svg><use href="#play"/></svg></button>
+        <div class="track">
+          <div class="track-label"><strong id="filename"></strong><span id="time"></span></div>
+          <div class="scrub"><canvas id="wave"></canvas><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Seek audio" disabled></div>
+        </div>
+        <button class="close" id="reset" aria-label="Remove clip" title="Remove clip"><svg><use href="#close"/></svg></button>
+      </div>
+      <div role="status" id="busy"><div class="spinner"></div><h2>Analyzing speech…</h2><p>Extracting voice features and comparing six emotions.</p></div>
+      <div id="result" hidden>
+        <div class="prediction">
+          <div id="face" aria-hidden="true"></div>
+          <p>Predicted emotion</p>
+          <h2 id="emotion" tabindex="-1" aria-live="polite"></h2>
+        </div>
+        <div class="ranking">
+          <h3>Model scores</h3>
+          <div id="scores"></div>
+          <p class="explain">Higher scores indicate a closer match, even when negative. Bars show the relative ranking for this clip.</p>
+        </div>
+      </div>
+      <button class="primary" id="another"><svg><use href="#up"/></svg>Analyze another clip</button>
+    </div>
+    <div id="error" role="alert" hidden></div>
+  </section>
+  <p class="privacy"><svg><use href="#lock"/></svg>Audio is processed locally and never stored.</p>
+</main>
+<dialog id="info" aria-labelledby="infoTitle">
+  <div class="dialog-top"><h2 id="infoTitle">How it works</h2><form method="dialog"><button aria-label="Close" class="close"><svg><use href="#close"/></svg></button></form></div>
+  <p>Choose a short recording of one person speaking, or try a CREMA-D sample. Analysis starts automatically. For the best results, use clear speech with little background noise.</p>
+  <h3>What the model hears</h3>
+  <p>The Ridge classifier uses 320 acoustic features, including pitch, energy, rhythm and changes over time. It compares anger, disgust, fear, happiness, neutrality and sadness.</p>
+  <h3>Understanding the result</h3>
+  <p>The highest decision score determines the predicted label. Scores can be negative and do not represent probabilities. The model classified 58.89% of 1,552 acted clips from 19 held-out speakers correctly.</p>
+  <p>It estimates vocal expression and can be wrong about how someone feels. Audio stays on this computer. Use WAV or FLAC to avoid changes from lossy compression. M4A support depends on your browser.</p>
+</dialog>
+</body>
+</html>

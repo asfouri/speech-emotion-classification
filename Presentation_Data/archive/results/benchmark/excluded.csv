@@ -1,0 +1,3 @@
+﻿source,setup,model,completed_folds,reason
+highpass,LazyPredict,CategoricalNB,0,Default standardization produced negative inputs. See 10_quantile_bins for the compatible version.
+highpass_wiener,LazyPredict,CategoricalNB,0,Default standardization produced negative inputs. See 10_quantile_bins for the compatible version.

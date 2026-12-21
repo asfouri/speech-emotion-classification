@@ -4,12 +4,13 @@
 !/data/audio/
 /data/audio/*
 !/data/audio/.gitkeep
+!/data/CREMA-D-LICENSE.txt
 !/data/labels.csv
 !/data/splits.csv
 /models/*
 !/models/.gitkeep
-/results/*
-!/results/.gitkeep
+/Presentation_Data/archive/.validation/
+/Presentation_Data/archive/data/processed/
 
 # Python environments and caches.
 .venv/
