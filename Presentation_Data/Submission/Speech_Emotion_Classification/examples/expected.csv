@@ -1,7 +1,0 @@
-filename,emotion,predicted
-1001_DFA_ANG_XX.wav,angry,angry
-1005_DFA_DIS_XX.wav,disgust,disgust
-1011_DFA_FEA_XX.wav,fear,sad
-1013_DFA_HAP_XX.wav,happy,happy
-1019_DFA_NEU_XX.wav,neutral,neutral
-1023_DFA_SAD_XX.wav,sad,neutral

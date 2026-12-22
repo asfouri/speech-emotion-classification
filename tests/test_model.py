@@ -24,7 +24,7 @@ class RidgeTests(unittest.TestCase):
         self.assertEqual((CONFIG.compare_features, CONFIG.selected_features), (128, 320))
         self.assertEqual((CONFIG.prosody_weight, CONFIG.ridge_alpha), (1.5, 100))
         self.assertEqual(CONFIG.model, ROOT / "models" / "emotion_ridge_320.joblib")
-        self.assertEqual(CONFIG.results, ROOT / "Presentation_Data" / "results" / "ridge_320")
+        self.assertEqual(CONFIG.results, ROOT / "results" / "ridge_320")
 
     def test_partitions_share_no_actor(self):
         train, test = load_partitions(CONFIG.splits, CONFIG.dataset)

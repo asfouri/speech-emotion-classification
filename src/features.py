@@ -12,14 +12,11 @@ Feature names start with their group, which makes it easy to compare sets:
     pitch_   fundamental frequency (F0) and voicing
     timing_  duration, pauses and voiced-stretch rhythm
 
-Run on audio after preprocess_audio() (noise reduction and silence trimming).
+Run on audio that is already filtered and trimmed (see extraction.py).
 """
 
 import numpy as np
-import pandas as pd
 import librosa
-
-from .splits import load_splits
 
 
 FEATURE_GROUPS = ("mfcc", "spec", "energy", "pitch", "timing")
@@ -141,7 +138,7 @@ def extract_features(waveform, sample_rate):
     Compute all features of one recording.
 
     Parameters:
-        waveform: Samples after preprocess_audio(), shape (samples,) or
+        waveform: Filtered and trimmed samples, shape (samples,) or
             (channels, samples); channels are averaged.
         sample_rate: Sampling rate in Hz.
 
@@ -168,20 +165,3 @@ def extract_features(waveform, sample_rate):
     length = min(len(voiced), len(energy_db))
     timing_features(waveform, energy_db[:length], voiced[:length], sample_rate, features)
     return features
-
-
-def feature_columns(table, groups=FEATURE_GROUPS):
-    """Names of the feature columns that belong to the given groups."""
-    unknown = set(groups) - set(FEATURE_GROUPS)
-    if unknown:
-        raise ValueError(f"Unknown feature groups: {sorted(unknown)}")
-    return [column for column in table.columns if column.split("_")[0] in groups]
-
-
-def load_features(path="data/processed/features.csv", splits_path="data/splits.csv"):
-    """Read the feature table joined with the speaker split (actor, emotion, split, fold)."""
-    features = pd.read_csv(path)
-    table = load_splits(splits_path).merge(features, on="filename", how="inner", validate="one_to_one")
-    if len(table) != len(features):
-        raise ValueError("Some feature rows have no entry in the split file.")
-    return table

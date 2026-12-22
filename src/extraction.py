@@ -1,4 +1,4 @@
-"""Extract the winning configuration's two acoustic branches from one raw recording."""
+"""Clean one raw recording in two ways and extract all its features."""
 from io import BytesIO
 
 import librosa
@@ -15,6 +15,12 @@ BINS = (3,)
 
 
 def branches(path):
+    """
+    Return the two cleaned versions of a recording, as 16 kHz mono audio.
+
+    Both are high-pass filtered and trimmed. The second is also denoised with
+    the Wiener filter. Raises ValueError for silent or too short recordings.
+    """
     signal, rate = decode_audio(path)
     if signal.ndim > 1:
         signal = signal.mean(axis=0)

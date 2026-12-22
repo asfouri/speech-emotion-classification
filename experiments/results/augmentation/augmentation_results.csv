@@ -1,0 +1,37 @@
+model,tested_on,version,accuracy_pct,change_points,folds_better_of_5,accuracy_sd_points,balanced_accuracy_pct,macro_f1_pct,recall_angry_pct,recall_disgust_pct,recall_fear_pct,recall_happy_pct,recall_neutral_pct,recall_sad_pct
+Ridge (320 features),Normal clips,No augmentation,59.7,,,1.47,59.81,59.57,73.2,52.28,49.27,54.11,64.37,65.64
+Ridge (320 features),Normal clips,Noise,59.67,-0.02,3,0.83,59.8,59.53,73.32,52.19,47.49,55.91,64.72,65.17
+Ridge (320 features),Normal clips,Pitch,58.8,-0.9,0,1.15,58.93,58.6,72.96,47.93,49.03,56.55,63.87,63.22
+Ridge (320 features),Normal clips,Speed,58.81,-0.89,1,0.84,58.94,58.57,73.85,47.1,48.27,56.24,64.04,64.11
+Ridge (320 features),Normal clips,Volume,60.09,0.39,3,1.25,60.22,59.96,73.5,52.61,47.7,56.3,65.65,65.58
+Ridge (320 features),Normal clips,All four,58.95,-0.75,1,0.67,59.07,58.69,74.24,48.0,47.58,58.21,64.02,62.38
+Ridge (320 features),Noisy clips,No augmentation,55.54,,,2.56,55.93,55.72,53.08,47.81,56.78,42.79,71.38,63.73
+Ridge (320 features),Noisy clips,Noise,58.92,3.38,5,1.68,59.01,58.78,71.51,50.19,48.18,54.72,62.6,66.9
+Ridge (320 features),Noisy clips,Pitch,56.85,1.31,4,1.85,57.1,57.04,57.06,50.53,51.34,52.35,66.78,64.5
+Ridge (320 features),Noisy clips,Speed,55.32,-0.22,2,1.73,55.7,55.47,49.76,42.57,55.93,54.67,70.83,60.44
+Ridge (320 features),Noisy clips,Volume,53.78,-1.77,0,2.64,54.2,53.72,40.47,51.55,50.85,44.42,71.04,66.85
+Ridge (320 features),Noisy clips,All four,58.15,2.6,4,1.05,58.27,58.04,68.78,48.28,48.36,56.7,63.1,64.38
+Ridge (320 features),Volume-changed clips,No augmentation,57.64,,,1.59,57.71,57.49,73.05,49.84,48.52,52.18,60.62,62.06
+Ridge (320 features),Volume-changed clips,Noise,57.57,-0.07,2,1.14,57.66,57.4,71.29,50.02,47.15,53.87,61.47,62.17
+Ridge (320 features),Volume-changed clips,Pitch,57.68,0.04,3,0.54,57.79,57.48,73.4,47.23,49.34,54.76,62.05,59.93
+Ridge (320 features),Volume-changed clips,Speed,57.67,0.03,3,0.51,57.75,57.41,74.56,46.44,49.35,54.64,61.14,60.39
+Ridge (320 features),Volume-changed clips,Volume,59.62,1.98,5,1.12,59.74,59.45,73.6,52.43,48.16,54.69,64.5,65.06
+Ridge (320 features),Volume-changed clips,All four,58.61,0.98,3,0.5,58.72,58.36,74.74,48.5,48.58,56.71,63.11,60.69
+SVM (566 features),Normal clips,No augmentation,60.85,,,0.87,60.93,60.72,75.13,51.04,51.99,58.12,64.09,65.19
+SVM (566 features),Normal clips,Noise,60.84,0.0,2,1.15,60.92,60.76,75.51,51.84,52.84,59.1,63.78,62.42
+SVM (566 features),Normal clips,Pitch,60.84,-0.01,3,1.39,60.98,60.66,75.3,49.86,51.94,59.1,66.84,62.85
+SVM (566 features),Normal clips,Speed,60.05,-0.8,0,1.1,60.17,59.8,75.19,48.13,51.38,58.22,64.86,63.23
+SVM (566 features),Normal clips,Volume,60.44,-0.41,0,1.06,60.48,60.38,75.0,52.52,53.65,57.4,62.26,62.08
+SVM (566 features),Normal clips,All four,60.44,-0.41,1,1.12,60.54,60.27,74.81,51.05,51.95,59.16,64.82,61.47
+SVM (566 features),Noisy clips,No augmentation,58.8,,,1.54,58.88,59.0,61.01,49.73,54.0,58.71,61.81,68.0
+SVM (566 features),Noisy clips,Noise,60.7,1.89,5,1.35,60.8,60.69,73.91,51.42,52.87,59.33,64.84,62.41
+SVM (566 features),Noisy clips,Pitch,58.72,-0.08,3,1.9,58.79,58.99,58.65,50.99,56.14,60.06,61.59,65.34
+SVM (566 features),Noisy clips,Speed,58.79,-0.02,2,2.09,58.93,58.9,62.02,45.63,56.03,60.94,64.63,64.32
+SVM (566 features),Noisy clips,Volume,57.5,-1.3,0,1.46,57.6,57.77,52.94,53.97,53.6,56.5,61.61,66.98
+SVM (566 features),Noisy clips,All four,60.96,2.15,5,1.65,61.08,60.91,72.84,52.3,53.22,60.52,66.17,61.45
+SVM (566 features),Volume-changed clips,No augmentation,59.4,,,1.27,59.44,59.25,73.21,50.12,54.04,55.55,61.09,62.61
+SVM (566 features),Volume-changed clips,Noise,58.9,-0.5,1,1.24,58.92,58.77,73.62,51.83,53.25,55.65,59.81,59.34
+SVM (566 features),Volume-changed clips,Pitch,59.32,-0.07,2,1.66,59.42,59.15,74.13,49.14,52.93,56.57,63.37,60.38
+SVM (566 features),Volume-changed clips,Speed,59.07,-0.33,2,1.6,59.15,58.82,74.32,47.95,53.06,56.47,62.33,60.74
+SVM (566 features),Volume-changed clips,Volume,60.31,0.91,5,1.1,60.35,60.24,74.91,52.52,52.76,56.91,62.12,62.89
+SVM (566 features),Volume-changed clips,All four,60.32,0.92,4,1.15,60.43,60.13,75.32,50.43,52.05,58.96,65.07,60.77

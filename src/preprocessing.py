@@ -111,19 +111,6 @@ def wiener_filter(waveform, sample_rate, noise_percentile=10, min_gain_db=-20, s
     return filtered.reshape(waveform.shape).astype(waveform.dtype, copy=False)
 
 
-def reduce_noise(waveform, sample_rate, cutoff_hz=80, min_gain_db=-20):
-    """
-    Default noise reduction: high-pass filter, then Wiener filter.
-
-    The high-pass removes rumble under the voice; the Wiener filter then
-    reduces the steady background noise left in the voice range. See TODO.md:
-    this choice is still to be confirmed on classification accuracy.
-    """
-
-    filtered = highpass_filter(waveform, sample_rate, cutoff_hz=cutoff_hz)
-    return wiener_filter(filtered, sample_rate, min_gain_db=min_gain_db)
-
-
 def silence_bounds(waveform, sample_rate, top_db=30, padding_ms=50, merge_gap_ms=150, min_sound_ms=100):
     """
     Find where speech starts and ends, as sample indices (start, end).
@@ -174,9 +161,9 @@ def trim_silence(waveform, sample_rate, top_db=30, padding_ms=50, merge_gap_ms=1
     """
     Remove silence at the start and end of a recording.
 
-    Run it after reduce_noise(): with the background noise lowered, the silent
-    edges stand out from the speech and are detected reliably. See
-    silence_bounds() for the parameters.
+    Run it after filtering: with the background noise lowered, the silent edges
+    stand out from the speech and are detected reliably. See silence_bounds()
+    for the parameters.
     """
 
     start, end = silence_bounds(
@@ -184,9 +171,3 @@ def trim_silence(waveform, sample_rate, top_db=30, padding_ms=50, merge_gap_ms=1
         merge_gap_ms=merge_gap_ms, min_sound_ms=min_sound_ms,
     )
     return np.asarray(waveform)[..., start:end]
-
-
-def preprocess_audio(waveform, sample_rate):
-    """Default preprocessing chain: reduce_noise(), then trim_silence()."""
-
-    return trim_silence(reduce_noise(waveform, sample_rate), sample_rate)

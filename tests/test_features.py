@@ -3,9 +3,8 @@
 import unittest
 
 import numpy as np
-import pandas as pd
 
-from src.features import FEATURE_GROUPS, extract_features, feature_columns
+from src.features import FEATURE_GROUPS, extract_features
 
 
 SAMPLE_RATE = 16000
@@ -67,13 +66,6 @@ class FeatureTest(unittest.TestCase):
             extract_features(np.zeros(SAMPLE_RATE, dtype=np.float32), SAMPLE_RATE)
         with self.assertRaises(ValueError):
             extract_features(voice(seconds=0.05), SAMPLE_RATE)
-
-    def test_feature_columns_selects_groups(self):
-        table = pd.DataFrame([{"filename": "x.wav", **self.vowel}])
-        self.assertEqual(len(feature_columns(table)), 121)
-        self.assertEqual(len(feature_columns(table, ["pitch", "timing"])), 12)
-        with self.assertRaises(ValueError):
-            feature_columns(table, ["chroma"])
 
 
 if __name__ == "__main__":

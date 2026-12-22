@@ -4,6 +4,7 @@ import unittest
 
 import pandas as pd
 
+from src.config import ROOT, load_config
 from src.splits import actor_of, check_speaker_splits, make_speaker_splits
 
 
@@ -49,6 +50,12 @@ class SpeakerSplitTest(unittest.TestCase):
     def test_same_seed_gives_same_split(self):
         again = make_speaker_splits(self.labels, test_size=0.2, n_folds=5, random_state=0)
         pd.testing.assert_frame_equal(self.splits, again)
+
+    def test_recreates_the_split_used_by_the_project(self):
+        labels = pd.read_csv(ROOT / "data" / "labels.csv")
+        labels = labels[labels["filename"] != "1076_MTI_SAD_XX.wav"]  # the only silent recording
+        saved = pd.read_csv(load_config().splits, dtype={"actor": str})
+        pd.testing.assert_frame_equal(make_speaker_splits(labels), saved)
 
     def test_check_rejects_actor_in_two_parts(self):
         broken = self.splits.copy()

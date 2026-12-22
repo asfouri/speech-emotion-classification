@@ -1,4 +1,4 @@
-# Preserve the exact bytes used by the feature cache and archive checksums.
+# Preserve the exact bytes used by the feature cache.
 * -text
 *.wav binary
 *.npy binary

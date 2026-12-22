@@ -4,7 +4,7 @@ paths:
   splits: data/splits.csv
   feature_cache: data/processed/final_566
   model: models/emotion_ridge_320.joblib
-  results: Presentation_Data/results/ridge_320
+  results: results/ridge_320
 
 # Sizes of the fixed speaker split, checked every time it is loaded.
 dataset:

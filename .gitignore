@@ -9,8 +9,6 @@
 !/data/splits.csv
 /models/*
 !/models/.gitkeep
-/Presentation_Data/archive/.validation/
-/Presentation_Data/archive/data/processed/
 
 # Python environments and caches.
 .venv/

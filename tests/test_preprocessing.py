@@ -6,8 +6,6 @@ import numpy as np
 
 from src.preprocessing import (
     highpass_filter,
-    preprocess_audio,
-    reduce_noise,
     silence_bounds,
     trim_silence,
     wiener_filter,
@@ -121,13 +119,6 @@ class WienerFilterTest(unittest.TestCase):
                 wiener_filter(noisy, SAMPLE_RATE, **settings)
 
 
-class ReduceNoiseTest(unittest.TestCase):
-    def test_is_highpass_then_wiener(self):
-        _, noisy = noisy_speech_like()
-        expected = wiener_filter(highpass_filter(noisy, SAMPLE_RATE), SAMPLE_RATE)
-        np.testing.assert_allclose(reduce_noise(noisy, SAMPLE_RATE), expected)
-
-
 def padded_speech(lead=0.5, trail=0.7, pause=0.0):
     """Silence (with faint noise), 1 kHz "speech", optional pause, silence."""
     rng = np.random.default_rng(2)
@@ -187,13 +178,6 @@ class TrimSilenceTest(unittest.TestCase):
         for setting in ("padding_ms", "merge_gap_ms", "min_sound_ms"):
             with self.assertRaises(ValueError):
                 silence_bounds(padded_speech(), SAMPLE_RATE, **{setting: -1})
-
-
-class PreprocessAudioTest(unittest.TestCase):
-    def test_is_reduce_noise_then_trim(self):
-        signal = padded_speech()
-        expected = trim_silence(reduce_noise(signal, SAMPLE_RATE), SAMPLE_RATE)
-        np.testing.assert_allclose(preprocess_audio(signal, SAMPLE_RATE), expected)
 
 
 if __name__ == "__main__":

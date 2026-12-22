@@ -11,7 +11,7 @@ FIELDS = [f"mfcc{i}" for i in range(1, 14)] + ["energy_db", "centroid", "zcr", "
 
 
 def mel_filters():
-    # Forty triangular mel filters, spanning zero through the 8 kHz Nyquist limit.
+    """Build forty triangular mel filters, from zero to the 8 kHz Nyquist limit."""
     edges = 700 * np.expm1(np.linspace(0, np.log1p(8000/700), 42))
     freqs = np.fft.rfftfreq(512, 1/16000)
     left = (freqs - edges[:-2, None]) / np.diff(edges)[:-1, None]
@@ -52,6 +52,7 @@ def temporal(audio, bins=PARTS):
 
 
 def init():
+    """Load the two openSMILE extractors. Call once per process, before names() or descriptors()."""
     # Older project environments installed openSMILE into a separate prefix.
     if find_spec("opensmile") is None:
         prefix = Path(__file__).resolve().parents[1] / ".validation"
@@ -65,6 +66,7 @@ def init():
 
 
 def names(bins=PARTS):
+    """Return the descriptor names, in the order of descriptors()."""
     return [f"t{n}_bin{i}_{stat}_{field}" for n in bins for i in range(1, n+1)
             for stat in ("mean", "std") for field in FIELDS] + [
                 "eg_" + c for c in eg.feature_names] + ["comp_" + c for c in comp.feature_names]
